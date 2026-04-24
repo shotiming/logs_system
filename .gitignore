@@ -1,0 +1,15 @@
+# build outputs
+*.o
+*.out
+*.log
+robot-arm-log-system
+build/
+
+# editor / system files
+.vscode/
+.idea/
+.DS_Store
+
+$ local env / temporary files
+*.tmp
+*.swp
